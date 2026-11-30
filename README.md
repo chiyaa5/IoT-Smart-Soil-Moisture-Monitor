@@ -120,6 +120,8 @@ Smart-Home-Energy-Meter/
 | **ESP-01 RX** | `Pin 11` | SoftwareSerial TX (routed through 5V-to-3.3V Logic Level Converter) |
 
 ---
+## Wokwi Simulation Link
+https://chiyaa5.github.io/IoT-Smart-Soil-Moisture-Monitor/
 
 ## Mathematical Working Principle
 
