@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "author": "Chindu Priyaa",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-breadboard-half", "id": "bb1", "top": 93, "left": 2.8, "attrs": {} },
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": -133.8, "left": 28.2, "attrs": {} },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": 111.6,
+      "left": 205.4,
+      "attrs": { "color": "red" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led2",
+      "top": 111.6,
+      "left": 243.8,
+      "attrs": { "color": "red" }
+    },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": 17.9, "left": -86.6, "attrs": {} },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 215.15,
+      "left": 230.4,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": 234.35,
+      "left": 230.4,
+      "attrs": { "value": "220" }
+    }
+  ],
+  "connections": [
+    [ "pot1:SIG", "uno:A0", "green", [ "v-9.6", "h287.6" ] ],
+    [ "pot1:VCC", "bb1:tp.2", "red", [ "v0", "h85.6" ] ],
+    [ "uno:5V", "bb1:tp.1", "red", [ "v28.7", "h-5.8" ] ],
+    [ "uno:GND.2", "bb1:tn.1", "black", [ "v38.3", "h-197.7", "v28.8" ] ],
+    [ "pot1:GND", "bb1:tn.2", "black", [ "v38.4", "h105.6" ] ],
+    [ "bb1:21t.c", "bb1:tn.3", "#8f4814", [ "v28.8", "h-153.6" ] ],
+    [ "bb1:22t.c", "r1:1", "green", [ "v0" ] ],
+    [ "bb1:25t.c", "bb1:tn.4", "#8f4814", [ "v28.8", "h-192", "v9.6" ] ],
+    [ "led1:A", "bb1:22t.b", "", [ "$bb" ] ],
+    [ "led1:C", "bb1:21t.b", "", [ "$bb" ] ],
+    [ "r1:1", "bb1:22b.g", "", [ "$bb" ] ],
+    [ "r1:2", "bb1:28b.g", "", [ "$bb" ] ],
+    [ "r2:1", "bb1:22b.i", "", [ "$bb" ] ],
+    [ "r2:2", "bb1:28b.i", "", [ "$bb" ] ],
+    [ "led2:A", "bb1:26t.b", "", [ "$bb" ] ],
+    [ "led2:C", "bb1:25t.b", "", [ "$bb" ] ],
+    [ "bb1:26t.c", "r2:2", "orange", [ "v38.4", "h57.6", "v28.8" ] ],
+    [ "bb1:29b.g", "uno:6", "orange", [ "v0", "h48", "v-345.6" ] ],
+    [ "bb1:21b.i", "uno:7", "orange", [ "v28.8", "h134.4", "v-393.6" ] ],
+    [ "uno:6", "uno:8", "green", [ "v0" ] ],
+    [ "uno:7", "uno:9", "green", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}
